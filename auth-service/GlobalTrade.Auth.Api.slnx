@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GlobalTrade.Auth.Api/GlobalTrade.Auth.Api.csproj" />
+    <Project Path="src/GlobalTrade.Auth.Application/GlobalTrade.Auth.Application.csproj" />
+    <Project Path="src/GlobalTrade.Auth.Domain/GlobalTrade.Auth.Domain.csproj" />
+    <Project Path="src/GlobalTrade.Auth.Infrastructure/GlobalTrade.Auth.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GlobalTrade.Auth.Tests.Integration/GlobalTrade.Auth.Tests.Integration.csproj" />
+    <Project Path="tests/GlobalTrade.Auth.Tests.Unit/GlobalTrade.Auth.Tests.Unit.csproj" />
+  </Folder>
+</Solution>

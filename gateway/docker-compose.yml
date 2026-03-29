@@ -1,0 +1,171 @@
+version: '3.8'
+
+services:
+  gateway:
+    build:
+      context: ../gateway
+      dockerfile: Dockerfile
+    ports:
+      - "5000:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      - auth-api
+      - order-api
+      - client-api
+      - document-api
+      - transport-api
+      - notif-api
+
+  auth-api:
+    build:
+      context: ../auth-service
+      dockerfile: Dockerfile
+    ports:
+      - "5006:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      mysql-auth:
+        condition: service_healthy
+
+  client-api:
+    build:
+      context: ../client-service
+      dockerfile: Dockerfile
+    ports:
+      - "5002:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      mysql-clients:
+        condition: service_healthy
+
+  order-api:
+    build:
+      context: ../order-service
+      dockerfile: Dockerfile
+    ports:
+      - "5001:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      mysql-orders:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  document-api:
+    build:
+      context: ../document-service
+      dockerfile: Dockerfile
+    ports:
+      - "5003:8080"
+    volumes:
+      - docs_storage:/app/documents
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      mysql-docs:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  transport-api:
+    build:
+      context: ../transport-service
+      dockerfile: Dockerfile
+    ports:
+      - "5004:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+
+  notif-api:
+    build:
+      context: ../notif-service
+      dockerfile: Dockerfile
+    ports:
+      - "5005:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      mysql-notif:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  mysql-auth:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+      MYSQL_DATABASE: auth_db
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mysql-clients:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+      MYSQL_DATABASE: clients_db
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mysql-orders:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+      MYSQL_DATABASE: orders_db
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mysql-docs:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+      MYSQL_DATABASE: docs_db
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mysql-notif:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+      MYSQL_DATABASE: notif_db
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  rabbitmq:
+    image: rabbitmq:3.12-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  docs_storage:

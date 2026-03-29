@@ -1,0 +1,11 @@
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\bin\Debug\net10.0\GlobalTrade.Notif.Domain.deps.json
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\bin\Debug\net10.0\GlobalTrade.Notif.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\bin\Debug\net10.0\GlobalTrade.Notif.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\obj\Debug\net10.0\GlobalTrade.Notif.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\obj\Debug\net10.0\GlobalTrade.Notif.Domain.AssemblyInfoInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\obj\Debug\net10.0\GlobalTrade.Notif.Domain.AssemblyInfo.cs
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\obj\Debug\net10.0\GlobalTrade.Notif.Domain.csproj.CoreCompileInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\obj\Debug\net10.0\GlobalTrade.Notif.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\obj\Debug\net10.0\refint\GlobalTrade.Notif.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\obj\Debug\net10.0\GlobalTrade.Notif.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\notif-service\src\GlobalTrade.Notif.Domain\obj\Debug\net10.0\ref\GlobalTrade.Notif.Domain.dll

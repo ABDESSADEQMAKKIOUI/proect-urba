@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GlobalTrade.Transport.Domain/1.0.0": {
+        "runtime": {
+          "GlobalTrade.Transport.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GlobalTrade.Transport.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

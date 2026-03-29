@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../GlobalTrade.Document.Domain/GlobalTrade.Document.Domain.csproj" />
+    <ProjectReference Include="../GlobalTrade.Document.Application/GlobalTrade.Document.Application.csproj" />
+    <PackageReference Include="Pomelo.EntityFrameworkCore.MySql" Version="9.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.0" />
+    <PackageReference Include="QuestPDF" Version="2024.12.4" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.3.3" />
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.3.3" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.0" />
+  </ItemGroup>
+</Project>

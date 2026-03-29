@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+
+  <defs>
+    <!-- Arrow markers -->
+    <marker id="arrGray"  markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#64748b"/></marker>
+    <marker id="arrGreen" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#10b981"/></marker>
+    <marker id="arrBlue"  markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#3b82f6"/></marker>
+    <marker id="arrOrange" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#f59e0b"/></marker>
+    <marker id="arrPurple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#8b5cf6"/></marker>
+    <marker id="arrRed"   markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#ef4444"/></marker>
+    <!-- Drop shadow -->
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#00000033"/>
+    </filter>
+    <!-- Subtle gradient for header -->
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════
+       BACKGROUND
+  ════════════════════════════════════════════════ -->
+  <rect width="1600" height="900" fill="#f8fafc"/>
+
+  <!-- ═══════════════════════════════════════════════
+       PHASE COLUMN BACKGROUNDS (alternating)
+       Columns start at x=160, each 240px wide
+       Phase 1: 160  Phase 2: 400  Phase 3: 640
+       Phase 4: 880  Phase 5: 1120 Phase 6: 1360  end:1600
+  ════════════════════════════════════════════════ -->
+  <rect x="160"  y="0" width="240" height="900" fill="#f0f4ff" opacity="0.6"/>
+  <rect x="400"  y="0" width="240" height="900" fill="#f0fdf4" opacity="0.6"/>
+  <rect x="640"  y="0" width="240" height="900" fill="#fffbeb" opacity="0.6"/>
+  <rect x="880"  y="0" width="240" height="900" fill="#fdf4ff" opacity="0.6"/>
+  <rect x="1120" y="0" width="240" height="900" fill="#fff1f2" opacity="0.6"/>
+  <rect x="1360" y="0" width="240" height="900" fill="#f0fdf4" opacity="0.5"/>
+
+  <!-- ═══════════════════════════════════════════════
+       TITLE BAR
+  ════════════════════════════════════════════════ -->
+  <rect x="0" y="0" width="1600" height="50" fill="url(#headerGrad)"/>
+  <text x="800" y="32" text-anchor="middle" fill="white" font-size="18" font-weight="bold" letter-spacing="1">GlobalTrade Connect — Workflow par Acteur</text>
+
+  <!-- ═══════════════════════════════════════════════
+       PHASE HEADER ROW  (y=50 → 95)
+  ════════════════════════════════════════════════ -->
+  <!-- Left label cell -->
+  <rect x="0" y="50" width="160" height="45" fill="#0f172a"/>
+  <text x="80" y="77" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="bold">ACTEUR</text>
+
+  <!-- Phase 1 -->
+  <rect x="160"  y="50" width="240" height="45" fill="#1e40af"/>
+  <text x="280"  y="70" text-anchor="middle" fill="white" font-size="11" font-weight="bold">① AUTHENTIFICATION</text>
+  <text x="280"  y="86" text-anchor="middle" fill="#bfdbfe" font-size="9">&amp; GESTION UTILISATEURS</text>
+
+  <!-- Phase 2 -->
+  <rect x="400"  y="50" width="240" height="45" fill="#166534"/>
+  <text x="520"  y="70" text-anchor="middle" fill="white" font-size="11" font-weight="bold">② CRÉATION COMMANDE</text>
+  <text x="520"  y="86" text-anchor="middle" fill="#bbf7d0" font-size="9">&amp; GESTION CLIENTS</text>
+
+  <!-- Phase 3 -->
+  <rect x="640"  y="50" width="240" height="45" fill="#92400e"/>
+  <text x="760"  y="70" text-anchor="middle" fill="white" font-size="11" font-weight="bold">③ TRANSPORT</text>
+  <text x="760"  y="86" text-anchor="middle" fill="#fde68a" font-size="9">DEVIS &amp; TARIFICATION</text>
+
+  <!-- Phase 4 -->
+  <rect x="880"  y="50" width="240" height="45" fill="#6b21a8"/>
+  <text x="1000" y="70" text-anchor="middle" fill="white" font-size="11" font-weight="bold">④ DOCUMENTS</text>
+  <text x="1000" y="86" text-anchor="middle" fill="#e9d5ff" font-size="9">GÉNÉRATION PDF / ZIP</text>
+
+  <!-- Phase 5 -->
+  <rect x="1120" y="50" width="240" height="45" fill="#9f1239"/>
+  <text x="1240" y="70" text-anchor="middle" fill="white" font-size="11" font-weight="bold">⑤ EXPÉDITION</text>
+  <text x="1240" y="86" text-anchor="middle" fill="#fecdd3" font-size="9">STATUT &amp; SUIVI</text>
+
+  <!-- Phase 6 -->
+  <rect x="1360" y="50" width="240" height="45" fill="#065f46"/>
+  <text x="1480" y="70" text-anchor="middle" fill="white" font-size="11" font-weight="bold">⑥ NOTIFICATIONS</text>
+  <text x="1480" y="86" text-anchor="middle" fill="#a7f3d0" font-size="9">EMAILS AUTOMATIQUES</text>
+
+  <!-- ═══════════════════════════════════════════════
+       ACTOR ROW SEPARATORS  (y lines)
+       Row 1 (Client):    95 → 285
+       Row 2 (Exporter): 285 → 510
+       Row 3 (Admin):    510 → 690
+       Row 4 (System):   690 → 865
+       Legend:           865 → 900
+  ════════════════════════════════════════════════ -->
+
+  <!-- ─── ROW 1: CLIENT / IMPORTATEUR ─── -->
+  <rect x="0" y="95"  width="160" height="190" fill="#dbeafe"/>
+  <!-- Actor icon circle -->
+  <circle cx="80" cy="145" r="22" fill="#3b82f6" filter="url(#shadow)"/>
+  <text x="80" y="141" text-anchor="middle" fill="white" font-size="16">👤</text>
+  <text x="80" y="160" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="bold">CLIENT</text>
+  <text x="80" y="174" text-anchor="middle" fill="#1e3a8a" font-size="9">(Importateur)</text>
+  <text x="80" y="195" text-anchor="middle" fill="#3b82f6" font-size="8">Accès: Email only</text>
+  <text x="80" y="207" text-anchor="middle" fill="#3b82f6" font-size="8">Pas d'accès direct</text>
+  <text x="80" y="219" text-anchor="middle" fill="#3b82f6" font-size="8">au système</text>
+  <line x1="0" y1="285" x2="1600" y2="285" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- ─── ROW 2: EXPORTATEUR ─── -->
+  <rect x="0" y="285" width="160" height="225" fill="#dcfce7"/>
+  <circle cx="80" cy="340" r="22" fill="#16a34a" filter="url(#shadow)"/>
+  <text x="80" y="336" text-anchor="middle" fill="white" font-size="16">🏭</text>
+  <text x="80" y="355" text-anchor="middle" fill="#14532d" font-size="11" font-weight="bold">EXPORTATEUR</text>
+  <text x="80" y="369" text-anchor="middle" fill="#14532d" font-size="9">(Commercial)</text>
+  <text x="80" y="390" text-anchor="middle" fill="#16a34a" font-size="8">Accès: Commandes</text>
+  <text x="80" y="402" text-anchor="middle" fill="#16a34a" font-size="8">Clients, Documents</text>
+  <text x="80" y="414" text-anchor="middle" fill="#16a34a" font-size="8">Transport, Expédition</text>
+  <line x1="0" y1="510" x2="1600" y2="510" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- ─── ROW 3: ADMIN ─── -->
+  <rect x="0" y="510" width="160" height="180" fill="#fef3c7"/>
+  <circle cx="80" cy="555" r="22" fill="#d97706" filter="url(#shadow)"/>
+  <text x="80" y="551" text-anchor="middle" fill="white" font-size="16">🛡</text>
+  <text x="80" y="570" text-anchor="middle" fill="#78350f" font-size="11" font-weight="bold">ADMIN</text>
+  <text x="80" y="590" text-anchor="middle" fill="#d97706" font-size="8">Accès: Full access</text>
+  <text x="80" y="602" text-anchor="middle" fill="#d97706" font-size="8">Tous les modules</text>
+  <text x="80" y="614" text-anchor="middle" fill="#d97706" font-size="8">+ Gestion users</text>
+  <line x1="0" y1="690" x2="1600" y2="690" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- ─── ROW 4: SYSTÈME (AUTO) ─── -->
+  <rect x="0" y="690" width="160" height="175" fill="#f3e8ff"/>
+  <circle cx="80" cy="735" r="22" fill="#7c3aed" filter="url(#shadow)"/>
+  <text x="80" y="731" text-anchor="middle" fill="white" font-size="16">⚙</text>
+  <text x="80" y="750" text-anchor="middle" fill="#3b0764" font-size="11" font-weight="bold">SYSTÈME</text>
+  <text x="80" y="764" text-anchor="middle" fill="#3b0764" font-size="9">(Automatique)</text>
+  <text x="80" y="785" text-anchor="middle" fill="#7c3aed" font-size="8">API Gateway, RabbitMQ</text>
+  <text x="80" y="797" text-anchor="middle" fill="#7c3aed" font-size="8">Microservices, Cache</text>
+  <line x1="0" y1="865" x2="1600" y2="865" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Vertical divider: actor col -->
+  <line x1="160" y1="50" x2="160" y2="865" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- ═══════════════════════════════════════════════
+       ACTION BOXES — HELPER: rx=6 rounded rect
+       Naming: row_phase  e.g. client_p1
+  ════════════════════════════════════════════════ -->
+
+  <!-- ══════════  ROW 1 – CLIENT  ══════════ -->
+
+  <!-- P1: No system access -->
+  <rect x="172" y="105" width="216" height="58" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="280" y="124" text-anchor="middle" fill="#1e40af" font-size="10" font-weight="bold">Pas d'accès au système</text>
+  <text x="280" y="139" text-anchor="middle" fill="#1e40af" font-size="9">Envoie demande par email</text>
+  <text x="280" y="153" text-anchor="middle" fill="#1e40af" font-size="9">à l'exportateur</text>
+
+  <!-- P2: Request recorded -->
+  <rect x="412" y="105" width="216" height="58" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="520" y="124" text-anchor="middle" fill="#1e40af" font-size="10" font-weight="bold">Demande enregistrée</text>
+  <text x="520" y="139" text-anchor="middle" fill="#1e40af" font-size="9">par l'exportateur</text>
+  <text x="520" y="153" text-anchor="middle" fill="#64748b" font-size="9">(pas d'accès direct)</text>
+
+  <!-- P3: Transparent -->
+  <rect x="652" y="115" width="216" height="40" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="760" y="133" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">Transparent pour</text>
+  <text x="760" y="147" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">le client</text>
+
+  <!-- P4: Receives Proforma, reviews -->
+  <rect x="892" y="100" width="216" height="72" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1000" y="118" text-anchor="middle" fill="#1e40af" font-size="10" font-weight="bold">Reçoit la Proforma</text>
+  <text x="1000" y="133" text-anchor="middle" fill="#1e40af" font-size="9">Révise les prix &amp; conditions</text>
+  <text x="1000" y="148" text-anchor="middle" fill="#16a34a" font-size="9" font-weight="bold">✓ Accepte</text>
+  <text x="1000" y="163" text-anchor="middle" fill="#dc2626" font-size="9" font-weight="bold">✗ Rejette / Négocie</text>
+
+  <!-- P5: Waiting -->
+  <rect x="1132" y="115" width="216" height="40" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="1240" y="133" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">Attend la livraison</text>
+  <text x="1240" y="147" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">de la marchandise</text>
+
+  <!-- P6: Receives emails -->
+  <rect x="1372" y="100" width="216" height="72" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1480" y="118" text-anchor="middle" fill="#14532d" font-size="10" font-weight="bold">Reçoit 2 emails</text>
+  <text x="1480" y="134" text-anchor="middle" fill="#14532d" font-size="9">📧 Confirmation commande</text>
+  <text x="1480" y="150" text-anchor="middle" fill="#14532d" font-size="9">📧 Avis d'expédition +</text>
+  <text x="1480" y="164" text-anchor="middle" fill="#14532d" font-size="9">   n° de suivi transporteur</text>
+
+  <!-- ══════════  ROW 2 – EXPORTATEUR  ══════════ -->
+
+  <!-- P1: Login -->
+  <rect x="172" y="295" width="216" height="72" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="280" y="313" text-anchor="middle" fill="#14532d" font-size="10" font-weight="bold">Se connecte au système</text>
+  <text x="280" y="328" text-anchor="middle" fill="#14532d" font-size="9">POST /api/auth/login</text>
+  <text x="280" y="343" text-anchor="middle" fill="#14532d" font-size="9">→ Reçoit token JWT</text>
+  <text x="280" y="358" text-anchor="middle" fill="#166534" font-size="8">Rôle: Exporter</text>
+
+  <!-- P2: Create order + client -->
+  <rect x="412" y="295" width="216" height="100" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="520" y="313" text-anchor="middle" fill="#14532d" font-size="10" font-weight="bold">Crée / sélectionne client</text>
+  <text x="520" y="328" text-anchor="middle" fill="#14532d" font-size="9">POST /api/clients</text>
+  <text x="520" y="345" text-anchor="middle" fill="#14532d" font-size="10" font-weight="bold">Crée la commande</text>
+  <text x="520" y="360" text-anchor="middle" fill="#14532d" font-size="9">POST /api/orders</text>
+  <text x="520" y="375" text-anchor="middle" fill="#14532d" font-size="9">Saisit produits, qté, prix, poids</text>
+  <text x="520" y="389" text-anchor="middle" fill="#14532d" font-size="8">Statut initial → Draft</text>
+
+  <!-- P3: Views quotes -->
+  <rect x="652" y="295" width="216" height="85" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="760" y="313" text-anchor="middle" fill="#14532d" font-size="10" font-weight="bold">Visualise les devis</text>
+  <text x="760" y="328" text-anchor="middle" fill="#14532d" font-size="9">GET /api/transport/quote</text>
+  <text x="760" y="343" text-anchor="middle" fill="#14532d" font-size="9">Consulte DHL / FedEx / Maersk</text>
+  <text x="760" y="360" text-anchor="middle" fill="#14532d" font-size="9">Le système choisit le</text>
+  <text x="760" y="374" text-anchor="middle" fill="#14532d" font-size="9">meilleur tarif automatiquement</text>
+
+  <!-- P4: Generate docs -->
+  <rect x="892" y="295" width="216" height="100" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1000" y="313" text-anchor="middle" fill="#14532d" font-size="10" font-weight="bold">Génère les documents</text>
+  <text x="1000" y="329" text-anchor="middle" fill="#14532d" font-size="9">📄 Proforma → envoie client</text>
+  <text x="1000" y="345" text-anchor="middle" fill="#14532d" font-size="9">Après acceptation :</text>
+  <text x="1000" y="360" text-anchor="middle" fill="#14532d" font-size="9">📦 Bundle ZIP complet</text>
+  <text x="1000" y="375" text-anchor="middle" fill="#14532d" font-size="9">POST /api/documents/bundle</text>
+  <text x="1000" y="390" text-anchor="middle" fill="#14532d" font-size="8">Invoice + Customs + PackingList</text>
+
+  <!-- P5: Update status, ship -->
+  <rect x="1132" y="295" width="216" height="100" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1240" y="313" text-anchor="middle" fill="#14532d" font-size="10" font-weight="bold">Gère l'expédition</text>
+  <text x="1240" y="329" text-anchor="middle" fill="#14532d" font-size="9">PUT /api/orders/{id}/status</text>
+  <text x="1240" y="348" text-anchor="middle" fill="#f59e0b" font-size="9">Draft → Validated</text>
+  <text x="1240" y="363" text-anchor="middle" fill="#f59e0b" font-size="9">→ InProgress → Shipped</text>
+  <text x="1240" y="380" text-anchor="middle" fill="#14532d" font-size="9">Saisit n° tracking</text>
+  <text x="1240" y="395" text-anchor="middle" fill="#14532d" font-size="8">&amp; nom du transporteur</text>
+
+  <!-- P6: Nothing (auto) -->
+  <rect x="1372" y="325" width="216" height="40" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="1480" y="343" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">Notifications envoyées</text>
+  <text x="1480" y="357" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">automatiquement</text>
+
+  <!-- ══════════  ROW 3 – ADMIN  ══════════ -->
+
+  <!-- P1: Register users -->
+  <rect x="172" y="520" width="216" height="72" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="280" y="538" text-anchor="middle" fill="#78350f" font-size="10" font-weight="bold">Enregistre les utilisateurs</text>
+  <text x="280" y="553" text-anchor="middle" fill="#78350f" font-size="9">POST /api/auth/register</text>
+  <text x="280" y="568" text-anchor="middle" fill="#78350f" font-size="9">Crée les comptes Exportateur</text>
+  <text x="280" y="581" text-anchor="middle" fill="#92400e" font-size="8">Seul l'Admin peut inscrire</text>
+
+  <!-- P2: Oversight -->
+  <rect x="412" y="520" width="216" height="58" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="520" y="538" text-anchor="middle" fill="#78350f" font-size="10" font-weight="bold">Supervision commandes</text>
+  <text x="520" y="553" text-anchor="middle" fill="#78350f" font-size="9">GET /api/orders (toutes)</text>
+  <text x="520" y="568" text-anchor="middle" fill="#78350f" font-size="9">DELETE /api/orders/{id}</text>
+
+  <!-- P3: nothing -->
+  <rect x="652" y="540" width="216" height="35" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="760" y="558" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">Géré par le système</text>
+  <text x="760" y="572" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">automatiquement</text>
+
+  <!-- P4: Can generate docs -->
+  <rect x="892" y="520" width="216" height="58" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1000" y="538" text-anchor="middle" fill="#78350f" font-size="10" font-weight="bold">Peut générer documents</text>
+  <text x="1000" y="553" text-anchor="middle" fill="#78350f" font-size="9">Accès identique</text>
+  <text x="1000" y="568" text-anchor="middle" fill="#78350f" font-size="9">à l'exportateur</text>
+
+  <!-- P5: Update status, delete -->
+  <rect x="1132" y="520" width="216" height="72" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1240" y="538" text-anchor="middle" fill="#78350f" font-size="10" font-weight="bold">Supervise les expéditions</text>
+  <text x="1240" y="553" text-anchor="middle" fill="#78350f" font-size="9">Modifie le statut</text>
+  <text x="1240" y="568" text-anchor="middle" fill="#78350f" font-size="9">PUT /api/orders/{id}/status</text>
+  <text x="1240" y="581" text-anchor="middle" fill="#78350f" font-size="8">Surveillance globale</text>
+
+  <!-- P6: Nothing -->
+  <rect x="1372" y="540" width="216" height="35" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="1480" y="558" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">Géré par le système</text>
+  <text x="1480" y="572" text-anchor="middle" fill="#94a3b8" font-size="9" font-style="italic">automatiquement</text>
+
+  <!-- ══════════  ROW 4 – SYSTÈME  ══════════ -->
+
+  <!-- P1: JWT validation, routing -->
+  <rect x="172" y="700" width="216" height="72" rx="6" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="280" y="718" text-anchor="middle" fill="#3b0764" font-size="10" font-weight="bold">API Gateway (Ocelot)</text>
+  <text x="280" y="733" text-anchor="middle" fill="#3b0764" font-size="9">Valide le JWT à chaque requête</text>
+  <text x="280" y="748" text-anchor="middle" fill="#3b0764" font-size="9">Route vers le bon microservice</text>
+  <text x="280" y="761" text-anchor="middle" fill="#6d28d9" font-size="8">Port 5000 → auth/orders/docs…</text>
+
+  <!-- P2: Auto ref, price calc -->
+  <rect x="412" y="700" width="216" height="85" rx="6" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="520" y="718" text-anchor="middle" fill="#3b0764" font-size="10" font-weight="bold">Calculs automatiques</text>
+  <text x="520" y="733" text-anchor="middle" fill="#3b0764" font-size="9">Génère référence ORD-YYYY-XXXX</text>
+  <text x="520" y="750" text-anchor="middle" fill="#3b0764" font-size="9">Prix = ΣLignes + Transport</text>
+  <text x="520" y="765" text-anchor="middle" fill="#3b0764" font-size="9">         + Marge %</text>
+  <text x="520" y="779" text-anchor="middle" fill="#6d28d9" font-size="8">Statut initial : Draft</text>
+
+  <!-- P3: Transport quotes, cache -->
+  <rect x="652" y="700" width="216" height="85" rx="6" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="760" y="718" text-anchor="middle" fill="#3b0764" font-size="10" font-weight="bold">Transport Service</text>
+  <text x="760" y="733" text-anchor="middle" fill="#3b0764" font-size="9">Interroge DHL, FedEx, Maersk</text>
+  <text x="760" y="748" text-anchor="middle" fill="#3b0764" font-size="9">Cache résultats 30 min</text>
+  <text x="760" y="763" text-anchor="middle" fill="#3b0764" font-size="9">Sélectionne meilleur prix</text>
+  <text x="760" y="778" text-anchor="middle" fill="#6d28d9" font-size="8">Paramètres : pays + poids (kg)</text>
+
+  <!-- P4: PDF gen parallel -->
+  <rect x="892" y="700" width="216" height="85" rx="6" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1000" y="718" text-anchor="middle" fill="#3b0764" font-size="10" font-weight="bold">Document Service</text>
+  <text x="1000" y="733" text-anchor="middle" fill="#3b0764" font-size="9">Génère PDFs en parallèle</text>
+  <text x="1000" y="748" text-anchor="middle" fill="#3b0764" font-size="9">Invoice / Proforma /</text>
+  <text x="1000" y="763" text-anchor="middle" fill="#3b0764" font-size="9">Customs / PackingList</text>
+  <text x="1000" y="778" text-anchor="middle" fill="#6d28d9" font-size="8">Bundle → ZIP (QuestPDF)</text>
+
+  <!-- P5: Publish events -->
+  <rect x="1132" y="700" width="216" height="85" rx="6" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1240" y="718" text-anchor="middle" fill="#3b0764" font-size="10" font-weight="bold">Publie sur RabbitMQ</text>
+  <text x="1240" y="733" text-anchor="middle" fill="#3b0764" font-size="9">🐇 OrderCreatedEvent</text>
+  <text x="1240" y="748" text-anchor="middle" fill="#3b0764" font-size="9">🐇 OrderShippedEvent</text>
+  <text x="1240" y="763" text-anchor="middle" fill="#3b0764" font-size="9">(OrderCancelledEvent)</text>
+  <text x="1240" y="778" text-anchor="middle" fill="#6d28d9" font-size="8">MassTransit messaging</text>
+
+  <!-- P6: Send emails -->
+  <rect x="1372" y="700" width="216" height="85" rx="6" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1480" y="718" text-anchor="middle" fill="#3b0764" font-size="10" font-weight="bold">Notification Service</text>
+  <text x="1480" y="733" text-anchor="middle" fill="#3b0764" font-size="9">Consomme les events</text>
+  <text x="1480" y="748" text-anchor="middle" fill="#3b0764" font-size="9">Envoie emails SMTP</text>
+  <text x="1480" y="763" text-anchor="middle" fill="#3b0764" font-size="9">Logue tentatives en DB</text>
+  <text x="1480" y="778" text-anchor="middle" fill="#6d28d9" font-size="8">notif_db : succès / échec</text>
+
+  <!-- ═══════════════════════════════════════════════
+       FLOW ARROWS (cross-row interactions)
+  ════════════════════════════════════════════════ -->
+
+  <!-- Client sends email → Exporter receives (P1, vertical dashed) -->
+  <line x1="280" y1="163" x2="280" y2="293" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrBlue)"/>
+  <rect x="186" y="210" width="188" height="16" rx="3" fill="#dbeafe" opacity="0.9"/>
+  <text x="280" y="222" text-anchor="middle" fill="#1e40af" font-size="8">📧 Demande par email</text>
+
+  <!-- Exporter → System (Order creation) -->
+  <line x1="520" y1="395" x2="520" y2="698" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arrGreen)"/>
+
+  <!-- System transport → Exporter (P3) -->
+  <line x1="760" y1="698" x2="760" y2="380" stroke="#8b5cf6" stroke-width="1.5" marker-end="url(#arrPurple)"/>
+  <rect x="666" y="437" width="188" height="16" rx="3" fill="#f3e8ff" opacity="0.9"/>
+  <text x="760" y="449" text-anchor="middle" fill="#6d28d9" font-size="8">Meilleur tarif retourné</text>
+
+  <!-- Exporter sends Proforma → Client (P4) -->
+  <line x1="1000" y1="293" x2="1000" y2="172" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrGreen)"/>
+  <rect x="906" y="215" width="188" height="16" rx="3" fill="#dcfce7" opacity="0.9"/>
+  <text x="1000" y="227" text-anchor="middle" fill="#14532d" font-size="8">📄 Proforma envoyée</text>
+
+  <!-- Client accepts → back to exporter (P4) -->
+  <line x1="1030" y1="155" x2="1050" y2="155" stroke="#3b82f6" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="1050" y1="155" x2="1050" y2="260" stroke="#3b82f6" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="1050" y1="260" x2="1030" y2="260" stroke="#3b82f6" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#arrBlue)"/>
+
+  <!-- Exporter shipped → System publishes event (P5) -->
+  <line x1="1240" y1="395" x2="1240" y2="698" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arrGreen)"/>
+
+  <!-- System event → Client receives email (P6) -->
+  <line x1="1480" y1="698" x2="1480" y2="172" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <rect x="1386" y="430" width="188" height="16" rx="3" fill="#f3e8ff" opacity="0.9"/>
+  <text x="1480" y="442" text-anchor="middle" fill="#6d28d9" font-size="8">📧 Email auto au client</text>
+
+  <!-- Phase vertical dividers -->
+  <line x1="400"  y1="95" x2="400"  y2="865" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="640"  y1="95" x2="640"  y2="865" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="880"  y1="95" x2="880"  y2="865" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="1120" y1="95" x2="1120" y2="865" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="1360" y1="95" x2="1360" y2="865" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,2"/>
+
+  <!-- ═══════════════════════════════════════════════
+       STATUS FLOW BANNER (between rows 2 & 3)
+  ════════════════════════════════════════════════ -->
+  <rect x="892" y="462" width="468" height="24" rx="4" fill="#1e293b" opacity="0.85"/>
+  <text x="900" y="478" fill="#94a3b8" font-size="8" font-weight="bold">CYCLE DE STATUT :</text>
+  <rect x="993" y="465" width="52" height="16" rx="3" fill="#64748b"/>
+  <text x="1019" y="477" text-anchor="middle" fill="white" font-size="8" font-weight="bold">Draft</text>
+  <text x="1052" y="477" fill="#94a3b8" font-size="10">→</text>
+  <rect x="1062" y="465" width="66" height="16" rx="3" fill="#0369a1"/>
+  <text x="1095" y="477" text-anchor="middle" fill="white" font-size="8" font-weight="bold">Validated</text>
+  <text x="1135" y="477" fill="#94a3b8" font-size="10">→</text>
+  <rect x="1145" y="465" width="68" height="16" rx="3" fill="#7c3aed"/>
+  <text x="1179" y="477" text-anchor="middle" fill="white" font-size="8" font-weight="bold">InProgress</text>
+  <text x="1220" y="477" fill="#94a3b8" font-size="10">→</text>
+  <rect x="1230" y="465" width="54" height="16" rx="3" fill="#16a34a"/>
+  <text x="1257" y="477" text-anchor="middle" fill="white" font-size="8" font-weight="bold">Shipped</text>
+  <text x="1291" y="477" fill="#94a3b8" font-size="10">/</text>
+  <rect x="1302" y="465" width="54" height="16" rx="3" fill="#dc2626"/>
+  <text x="1329" y="477" text-anchor="middle" fill="white" font-size="8" font-weight="bold">Cancelled</text>
+
+  <!-- ═══════════════════════════════════════════════
+       LEGEND BAR
+  ════════════════════════════════════════════════ -->
+  <rect x="0" y="865" width="1600" height="35" fill="#1e293b"/>
+  <!-- Legend items -->
+  <line x1="175" y1="882" x2="205" y2="882" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <text x="210" y="886" fill="#cbd5e1" font-size="9">Action client (externe)</text>
+
+  <line x1="370" y1="882" x2="400" y2="882" stroke="#16a34a" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <text x="405" y="886" fill="#cbd5e1" font-size="9">Action exportateur → système</text>
+
+  <line x1="590" y1="882" x2="620" y2="882" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrPurple)"/>
+  <text x="625" y="886" fill="#cbd5e1" font-size="9">Réponse système automatique</text>
+
+  <line x1="820" y1="877" x2="850" y2="877" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="855" y="881" fill="#cbd5e1" font-size="9">Communication externe (email)</text>
+
+  <rect x="1060" y="873" width="12" height="12" rx="2" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="1078" y="883" fill="#94a3b8" font-size="9">Acteur non impliqué à cette étape</text>
+
+  <text x="1420" y="883" fill="#475569" font-size="8">GlobalTrade Connect © Microservices Architecture</text>
+
+</svg>

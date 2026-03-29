@@ -1,0 +1,6 @@
+{
+  "GlobalTrade.Auth.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\zh\\Desktop\\master\\globaltrade-connect\\auth-service\\src\\GlobalTrade.Auth.Api",
+  "GlobalTrade.Auth.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\zh\\Desktop\\master\\globaltrade-connect\\auth-service\\src\\GlobalTrade.Auth.Application",
+  "GlobalTrade.Auth.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\zh\\Desktop\\master\\globaltrade-connect\\auth-service\\src\\GlobalTrade.Auth.Domain",
+  "GlobalTrade.Auth.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\zh\\Desktop\\master\\globaltrade-connect\\auth-service\\src\\GlobalTrade.Auth.Infrastructure"
+}

@@ -1,0 +1,17 @@
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\bin\Debug\net10.0\GlobalTrade.Transport.Infrastructure.deps.json
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\bin\Debug\net10.0\GlobalTrade.Transport.Infrastructure.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\bin\Debug\net10.0\GlobalTrade.Transport.Infrastructure.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\bin\Debug\net10.0\GlobalTrade.Transport.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\bin\Debug\net10.0\GlobalTrade.Transport.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\bin\Debug\net10.0\GlobalTrade.Transport.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\bin\Debug\net10.0\GlobalTrade.Transport.Application.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\GlobalTrade.Transport.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\GlobalTrade.Transport.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\GlobalTrade.Transport.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\GlobalTrade.Transport.Infrastructure.AssemblyInfo.cs
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\GlobalTrade.Transport.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\GlobalTr.BA7BEEAB.Up2Date
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\GlobalTrade.Transport.Infrastructure.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\refint\GlobalTrade.Transport.Infrastructure.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\GlobalTrade.Transport.Infrastructure.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\transport-service\src\GlobalTrade.Transport.Infrastructure\obj\Debug\net10.0\ref\GlobalTrade.Transport.Infrastructure.dll

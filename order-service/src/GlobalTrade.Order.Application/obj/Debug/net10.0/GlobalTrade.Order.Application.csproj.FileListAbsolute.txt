@@ -1,0 +1,15 @@
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\GlobalTrade.Order.Application.csproj.AssemblyReference.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\GlobalTrade.Order.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\GlobalTrade.Order.Application.AssemblyInfoInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\GlobalTrade.Order.Application.AssemblyInfo.cs
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\GlobalTrade.Order.Application.csproj.CoreCompileInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\bin\Debug\net10.0\GlobalTrade.Order.Application.deps.json
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\bin\Debug\net10.0\GlobalTrade.Order.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\bin\Debug\net10.0\GlobalTrade.Order.Application.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\bin\Debug\net10.0\GlobalTrade.Order.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\bin\Debug\net10.0\GlobalTrade.Order.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\GlobalTr.6DACCECF.Up2Date
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\GlobalTrade.Order.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\refint\GlobalTrade.Order.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\GlobalTrade.Order.Application.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\order-service\src\GlobalTrade.Order.Application\obj\Debug\net10.0\ref\GlobalTrade.Order.Application.dll

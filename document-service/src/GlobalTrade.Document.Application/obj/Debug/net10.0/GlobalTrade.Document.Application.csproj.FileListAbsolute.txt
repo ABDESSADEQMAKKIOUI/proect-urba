@@ -1,0 +1,15 @@
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\bin\Debug\net10.0\GlobalTrade.Document.Application.deps.json
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\bin\Debug\net10.0\GlobalTrade.Document.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\bin\Debug\net10.0\GlobalTrade.Document.Application.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\bin\Debug\net10.0\GlobalTrade.Document.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\bin\Debug\net10.0\GlobalTrade.Document.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\GlobalTrade.Document.Application.csproj.AssemblyReference.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\GlobalTrade.Document.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\GlobalTrade.Document.Application.AssemblyInfoInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\GlobalTrade.Document.Application.AssemblyInfo.cs
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\GlobalTrade.Document.Application.csproj.CoreCompileInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\GlobalTr.3B650B24.Up2Date
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\GlobalTrade.Document.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\refint\GlobalTrade.Document.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\GlobalTrade.Document.Application.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\document-service\src\GlobalTrade.Document.Application\obj\Debug\net10.0\ref\GlobalTrade.Document.Application.dll

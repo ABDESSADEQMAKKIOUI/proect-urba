@@ -1,0 +1,11 @@
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\obj\Release\net10.0\GlobalTrade.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\obj\Release\net10.0\GlobalTrade.Contracts.AssemblyInfoInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\obj\Release\net10.0\GlobalTrade.Contracts.AssemblyInfo.cs
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\obj\Release\net10.0\GlobalTrade.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\bin\Release\net10.0\GlobalTrade.Contracts.deps.json
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\bin\Release\net10.0\GlobalTrade.Contracts.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\bin\Release\net10.0\GlobalTrade.Contracts.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\obj\Release\net10.0\GlobalTrade.Contracts.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\obj\Release\net10.0\refint\GlobalTrade.Contracts.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\obj\Release\net10.0\GlobalTrade.Contracts.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\contracts\obj\Release\net10.0\ref\GlobalTrade.Contracts.dll

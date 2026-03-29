@@ -1,0 +1,17 @@
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\bin\Debug\net10.0\GlobalTrade.Auth.Infrastructure.deps.json
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\bin\Debug\net10.0\GlobalTrade.Auth.Infrastructure.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\bin\Debug\net10.0\GlobalTrade.Auth.Infrastructure.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\bin\Debug\net10.0\GlobalTrade.Auth.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\bin\Debug\net10.0\GlobalTrade.Auth.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\bin\Debug\net10.0\GlobalTrade.Auth.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\bin\Debug\net10.0\GlobalTrade.Auth.Application.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\GlobalTrade.Auth.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\GlobalTrade.Auth.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\GlobalTrade.Auth.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\GlobalTrade.Auth.Infrastructure.AssemblyInfo.cs
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\GlobalTrade.Auth.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\GlobalTr.34D0B83B.Up2Date
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\GlobalTrade.Auth.Infrastructure.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\refint\GlobalTrade.Auth.Infrastructure.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\GlobalTrade.Auth.Infrastructure.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Infrastructure\obj\Debug\net10.0\ref\GlobalTrade.Auth.Infrastructure.dll

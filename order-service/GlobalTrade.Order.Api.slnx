@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GlobalTrade.Order.Api/GlobalTrade.Order.Api.csproj" />
+    <Project Path="src/GlobalTrade.Order.Application/GlobalTrade.Order.Application.csproj" />
+    <Project Path="src/GlobalTrade.Order.Domain/GlobalTrade.Order.Domain.csproj" />
+    <Project Path="src/GlobalTrade.Order.Infrastructure/GlobalTrade.Order.Infrastructure.csproj" />
+  </Folder>
+</Solution>

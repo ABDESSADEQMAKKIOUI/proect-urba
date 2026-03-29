@@ -1,0 +1,15 @@
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\bin\Debug\net10.0\GlobalTrade.Auth.Application.deps.json
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\bin\Debug\net10.0\GlobalTrade.Auth.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\bin\Debug\net10.0\GlobalTrade.Auth.Application.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\bin\Debug\net10.0\GlobalTrade.Auth.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\bin\Debug\net10.0\GlobalTrade.Auth.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\GlobalTrade.Auth.Application.csproj.AssemblyReference.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\GlobalTrade.Auth.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\GlobalTrade.Auth.Application.AssemblyInfoInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\GlobalTrade.Auth.Application.AssemblyInfo.cs
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\GlobalTrade.Auth.Application.csproj.CoreCompileInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\GlobalTr.8FDDABB2.Up2Date
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\GlobalTrade.Auth.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\refint\GlobalTrade.Auth.Application.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\GlobalTrade.Auth.Application.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\auth-service\src\GlobalTrade.Auth.Application\obj\Debug\net10.0\ref\GlobalTrade.Auth.Application.dll

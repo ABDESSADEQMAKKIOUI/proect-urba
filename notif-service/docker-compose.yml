@@ -1,0 +1,27 @@
+version: '3.8'
+services:
+  notif-api:
+    build: .
+    ports:
+      - "5005:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      mysql-notif:
+        condition: service_healthy
+  mysql-notif:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+      MYSQL_DATABASE: notif_db
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  rabbitmq:
+    image: rabbitmq:3.12-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"

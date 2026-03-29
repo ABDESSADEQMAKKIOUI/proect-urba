@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GlobalTrade.Notif.Api/GlobalTrade.Notif.Api.csproj" />
+    <Project Path="src/GlobalTrade.Notif.Application/GlobalTrade.Notif.Application.csproj" />
+    <Project Path="src/GlobalTrade.Notif.Domain/GlobalTrade.Notif.Domain.csproj" />
+    <Project Path="src/GlobalTrade.Notif.Infrastructure/GlobalTrade.Notif.Infrastructure.csproj" />
+  </Folder>
+</Solution>

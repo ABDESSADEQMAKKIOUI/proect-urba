@@ -1,0 +1,210 @@
+services:
+  gateway:
+    build:
+      context: ./gateway
+      dockerfile: Dockerfile
+    ports:
+      - "5000:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      - auth-api
+      - order-api
+      - client-api
+      - document-api
+      - transport-api
+      - notif-api
+
+  auth-api:
+    build:
+      context: ./auth-service
+      dockerfile: Dockerfile
+    ports:
+      - "5006:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__AuthDb=Server=mysql-auth;Port=3306;Database=auth_db;User=root;Password=Secret123!
+      - Seed__AdminEmail=admin@globaltrade.ma
+      - Seed__AdminPassword=Admin@1234
+    depends_on:
+      mysql-auth:
+        condition: service_healthy
+
+  client-api:
+    build:
+      context: ./client-service
+      dockerfile: Dockerfile
+    ports:
+      - "5002:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__ClientsDb=Server=mysql-clients;Port=3306;Database=clients_db;User=root;Password=Secret123!
+    depends_on:
+      mysql-clients:
+        condition: service_healthy
+
+  order-api:
+    build:
+      context: .
+      dockerfile: order-service/Dockerfile
+    ports:
+      - "5001:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__OrdersDb=Server=mysql-orders;Port=3306;Database=orders_db;User=root;Password=Secret123!
+      - ExternalServices__ClientApi=http://client-api:8080
+      - ExternalServices__TransportApi=http://transport-api:8080
+    depends_on:
+      mysql-orders:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  document-api:
+    build:
+      context: .
+      dockerfile: document-service/Dockerfile
+    ports:
+      - "5003:8080"
+    volumes:
+      - docs_storage:/app/documents
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DocsDb=Server=mysql-docs;Port=3306;Database=docs_db;User=root;Password=Secret123!
+      - ExternalServices__OrderApi=http://order-api:8080
+    depends_on:
+      mysql-docs:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      order-api:
+        condition: service_started
+
+  transport-api:
+    build:
+      context: ./transport-service
+      dockerfile: Dockerfile
+    ports:
+      - "5004:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+
+  notif-api:
+    build:
+      context: .
+      dockerfile: notif-service/Dockerfile
+    ports:
+      - "5005:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__NotifDb=Server=mysql-notif;Port=3306;Database=notif_db;User=root;Password=Secret123!
+    depends_on:
+      mysql-notif:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    depends_on:
+      - gateway
+
+  mysql-auth:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+    volumes:
+      - mysql_auth_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+  mysql-clients:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+    volumes:
+      - mysql_clients_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+  mysql-orders:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+    volumes:
+      - mysql_orders_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+  mysql-docs:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+    volumes:
+      - mysql_docs_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+  mysql-notif:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: Secret123!
+    volumes:
+      - mysql_notif_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pSecret123!"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+  rabbitmq:
+    image: rabbitmq:3.12-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    tmpfs:
+      - /var/lib/rabbitmq
+    environment:
+      RABBITMQ_ERLANG_COOKIE: "globaltrade-secret-cookie"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  docs_storage:
+  mysql_auth_data:
+  mysql_clients_data:
+  mysql_orders_data:
+  mysql_docs_data:
+  mysql_notif_data:

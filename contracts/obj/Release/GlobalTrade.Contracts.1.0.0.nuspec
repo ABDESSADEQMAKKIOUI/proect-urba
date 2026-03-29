@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>GlobalTrade.Contracts</id>
+    <version>1.0.0</version>
+    <authors>GlobalTrade.Contracts</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net10.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\zh\Desktop\master\globaltrade-connect\contracts\bin\Release\net10.0\GlobalTrade.Contracts.dll" target="lib\net10.0\GlobalTrade.Contracts.dll" />
+  </files>
+</package>

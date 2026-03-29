@@ -1,0 +1,11 @@
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\bin\Debug\net10.0\GlobalTrade.Client.Domain.deps.json
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\bin\Debug\net10.0\GlobalTrade.Client.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\bin\Debug\net10.0\GlobalTrade.Client.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\obj\Debug\net10.0\GlobalTrade.Client.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\obj\Debug\net10.0\GlobalTrade.Client.Domain.AssemblyInfoInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\obj\Debug\net10.0\GlobalTrade.Client.Domain.AssemblyInfo.cs
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\obj\Debug\net10.0\GlobalTrade.Client.Domain.csproj.CoreCompileInputs.cache
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\obj\Debug\net10.0\GlobalTrade.Client.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\obj\Debug\net10.0\refint\GlobalTrade.Client.Domain.dll
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\obj\Debug\net10.0\GlobalTrade.Client.Domain.pdb
+C:\Users\zh\Desktop\master\globaltrade-connect\client-service\src\GlobalTrade.Client.Domain\obj\Debug\net10.0\ref\GlobalTrade.Client.Domain.dll
