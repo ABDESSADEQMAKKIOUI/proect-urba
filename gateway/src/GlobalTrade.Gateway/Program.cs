@@ -36,7 +36,7 @@ builder.Services.AddAuthentication(opts =>
 });
 
 builder.Services.AddCors(o => o.AddDefaultPolicy(p =>
-    p.WithOrigins("http://localhost:3000", "http://localhost:5173")
+    p.WithOrigins("http://localhost:3000", "http://localhost:3001", "http://localhost:5173")
      .AllowAnyHeader()
      .AllowAnyMethod()));
 
@@ -48,6 +48,26 @@ var app = builder.Build();
 
 app.UseCors();
 app.UseAuthentication();
+
+// Handle OPTIONS preflight before Ocelot intercepts them
+app.Use(async (context, next) =>
+{
+    if (context.Request.Method == "OPTIONS")
+    {
+        var origin = context.Request.Headers.Origin.FirstOrDefault();
+        var allowed = new[] { "http://localhost:3000", "http://localhost:3001", "http://localhost:5173" };
+        if (origin != null && allowed.Contains(origin))
+        {
+            context.Response.Headers["Access-Control-Allow-Origin"] = origin;
+            context.Response.Headers["Access-Control-Allow-Methods"] = "GET, POST, PUT, DELETE, PATCH, OPTIONS";
+            context.Response.Headers["Access-Control-Allow-Headers"] = "Content-Type, Authorization";
+            context.Response.Headers["Access-Control-Max-Age"] = "86400";
+            context.Response.StatusCode = 204;
+            return;
+        }
+    }
+    await next();
+});
 
 app.UseSwaggerForOcelotUI(opt =>
 {

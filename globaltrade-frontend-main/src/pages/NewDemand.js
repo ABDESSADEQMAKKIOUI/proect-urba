@@ -2,12 +2,18 @@ import React, { useState, useMemo } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { ArrowLeft, PackageSearch } from 'lucide-react';
 import { useData } from '../context/DataContext';
+import { useAuth } from '../context/AuthContext';
 
 export default function NewDemand() {
-  const { clients, products, addDemand } = useData();
+  const { products, clientSubmitDemand } = useData();
+  const { user } = useAuth();
   const navigate = useNavigate();
-  const [form, setForm] = useState({ clientId: '', productId: '', quantity: '', destination: '', notes: '' });
+  const [form, setForm] = useState({
+    clientEmail: '', clientName: '', clientCompany: '', clientCountry: '',
+    productId: '', quantity: '', destination: '', notes: '',
+  });
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
 
   const set = (field) => (e) => setForm(f => ({ ...f, [field]: e.target.value }));
 
@@ -23,12 +29,27 @@ export default function NewDemand() {
   const fmt = (n) => n != null
     ? new Intl.NumberFormat('fr-MA', { style: 'currency', currency: 'EUR' }).format(n) : null;
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!form.clientId || !form.productId || !form.quantity || !form.destination) return;
-    addDemand(form);
-    setSubmitted(true);
-    setTimeout(() => navigate('/demands'), 1500);
+    if (!form.productId || !form.quantity || !form.destination) return;
+    setSubmitting(true);
+    try {
+      // Use typed client info, or fall back to logged-in user
+      const clientInfo = {
+        email: form.clientEmail || user?.email || '',
+        name: form.clientName || user?.name || '',
+        company: form.clientCompany || user?.company || '',
+        country: form.clientCountry || '',
+      };
+      await clientSubmitDemand(
+        { productId: form.productId, quantity: form.quantity, destination: form.destination, notes: form.notes, clientCountry: clientInfo.country },
+        { email: clientInfo.email, name: clientInfo.name, company: clientInfo.company }
+      );
+      setSubmitted(true);
+      setTimeout(() => navigate('/demands'), 1500);
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   if (submitted) {
@@ -67,15 +88,20 @@ export default function NewDemand() {
 
           <div className="form-grid">
             <div className="form-group">
-              <label>Client (Importateur) *</label>
-              <select value={form.clientId} onChange={set('clientId')} required>
-                <option value="">Sélectionner un client...</option>
-                {clients.map(c => <option key={c.id} value={c.id}>{c.name} — {c.country}</option>)}
-              </select>
+              <label>Email du Client *</label>
+              <input type="email" placeholder="client@example.com" value={form.clientEmail} onChange={set('clientEmail')} required />
             </div>
             <div className="form-group">
-              <label>Destination *</label>
-              <input type="text" placeholder="ex: Hamburg, Germany" value={form.destination} onChange={set('destination')} required />
+              <label>Nom du Client</label>
+              <input type="text" placeholder="ex: Hans Müller" value={form.clientName} onChange={set('clientName')} />
+            </div>
+            <div className="form-group">
+              <label>Société</label>
+              <input type="text" placeholder="ex: Meridian Trade GmbH" value={form.clientCompany} onChange={set('clientCompany')} />
+            </div>
+            <div className="form-group">
+              <label>Pays du Client</label>
+              <input type="text" placeholder="ex: Germany" value={form.clientCountry} onChange={set('clientCountry')} />
             </div>
             <div className="form-group">
               <label>Produit *</label>
@@ -88,6 +114,10 @@ export default function NewDemand() {
               <label>Quantité *</label>
               <input type="number" min="1" placeholder="ex: 500" value={form.quantity} onChange={set('quantity')} required />
               {selectedProduct && <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>Unité: {selectedProduct.unit} — Prix unitaire: {fmt(selectedProduct.pricePerUnit)}</div>}
+            </div>
+            <div className="form-group">
+              <label>Destination *</label>
+              <input type="text" placeholder="ex: Hamburg, Germany" value={form.destination} onChange={set('destination')} required />
             </div>
             <div className="form-group full">
               <label>Notes / Remarques</label>
@@ -106,7 +136,9 @@ export default function NewDemand() {
 
           <div className="form-footer">
             <Link to="/demands" className="btn btn-secondary">Annuler</Link>
-            <button type="submit" className="btn btn-primary">Créer la Demande →</button>
+            <button type="submit" className="btn btn-primary" disabled={submitting}>
+              {submitting ? 'Création...' : 'Créer la Demande →'}
+            </button>
           </div>
         </form>
       </div>

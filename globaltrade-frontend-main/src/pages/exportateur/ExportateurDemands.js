@@ -93,9 +93,11 @@ export default function ExportateurDemands() {
 
   const withDelay = async (fn, id, msg) => {
     setLoading(id);
-    await new Promise(r => setTimeout(r, 1000));
-    fn(id);
-    setLoading(null);
+    try {
+      await fn(id);
+    } finally {
+      setLoading(null);
+    }
     setToast(msg);
     setTimeout(() => setToast(null), 3500);
   };
@@ -158,7 +160,7 @@ export default function ExportateurDemands() {
                       d={d}
                       loading={loading}
                       onVerifyStock={id => withDelay(exportateurVerifyAndCallSOA, id, '✓ Stock confirmé — tarif de transport demandé au transitaire')}
-                      onSendOffer={id => { exportateurSendOffer(id); setToast('✉ Offre envoyée au client'); setTimeout(() => setToast(null), 3500); }}
+                      onSendOffer={id => withDelay(exportateurSendOffer, id, '✉ Offre envoyée au client')}
                       onShip={id => withDelay(exportateurShip, id, '🚢 Marchandise expédiée !')}
                     />
                   </div>

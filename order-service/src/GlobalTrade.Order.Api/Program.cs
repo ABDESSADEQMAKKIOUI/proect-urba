@@ -98,7 +98,14 @@ using (var scope = app.Services.CreateScope())
     {
         try
         {
-            scope.ServiceProvider.GetRequiredService<OrderDbContext>().Database.EnsureCreated();
+            var db  = scope.ServiceProvider.GetRequiredService<OrderDbContext>();
+            var env = scope.ServiceProvider.GetRequiredService<IWebHostEnvironment>();
+            // In Development, drop + recreate so new tables/columns are always applied.
+            if (env.IsDevelopment())
+            {
+                db.Database.EnsureDeleted();
+            }
+            db.Database.EnsureCreated();
             break;
         }
         catch (Exception ex) when (attempt < 10)

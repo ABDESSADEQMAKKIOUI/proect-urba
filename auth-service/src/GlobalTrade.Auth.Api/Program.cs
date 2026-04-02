@@ -100,7 +100,14 @@ using (var scope = app.Services.CreateScope())
     {
         try
         {
-            var db = scope.ServiceProvider.GetRequiredService<AuthDbContext>();
+            var db  = scope.ServiceProvider.GetRequiredService<AuthDbContext>();
+            var env = scope.ServiceProvider.GetRequiredService<IWebHostEnvironment>();
+            // In Development, drop + recreate so schema changes (new columns) are applied automatically.
+            // In Production, use EF migrations instead.
+            if (env.IsDevelopment())
+            {
+                db.Database.EnsureDeleted();
+            }
             db.Database.EnsureCreated();
             var userMgr = scope.ServiceProvider.GetRequiredService<UserManager<ApplicationUser>>();
             var roleMgr = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole<int>>>();

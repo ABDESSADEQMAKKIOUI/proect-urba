@@ -113,10 +113,12 @@ services:
 
   frontend:
     build:
-      context: ./frontend
+      context: ./globaltrade-frontend-main
       dockerfile: Dockerfile
+      args:
+        - REACT_APP_API_URL=http://localhost:5000
     ports:
-      - "3000:80"
+      - "3001:80"
     depends_on:
       - gateway
 
