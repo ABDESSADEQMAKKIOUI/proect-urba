@@ -50,6 +50,10 @@ builder.Services.AddHttpClient<ITransportServiceClient, TransportServiceClient>(
 
 builder.Services.AddScoped<IOrderRepository, OrderRepository>();
 builder.Services.AddScoped<IOrderService, OrderService>();
+builder.Services.AddScoped<IProductRepository, ProductRepository>();
+builder.Services.AddScoped<IProductService, ProductService>();
+builder.Services.AddScoped<IDemandRepository, DemandRepository>();
+builder.Services.AddScoped<IDemandService, DemandService>();
 builder.Services.AddFluentValidationAutoValidation();
 builder.Services.AddValidatorsFromAssemblyContaining<CreateOrderDtoValidator>();
 

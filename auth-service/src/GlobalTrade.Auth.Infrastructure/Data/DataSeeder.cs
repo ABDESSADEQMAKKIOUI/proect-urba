@@ -12,7 +12,7 @@ public static class DataSeeder
         ILogger logger)
     {
         // Seed roles
-        string[] roles = { "Admin", "Exporter", "Client" };
+        string[] roles = { "Admin", "Exporter", "Client", "Transitaire" };
         foreach (var role in roles)
         {
             if (!await roleManager.RoleExistsAsync(role))
@@ -22,29 +22,44 @@ public static class DataSeeder
             }
         }
 
-        // Read initial admin from env/config with fallback defaults
+        // Admin
         var adminEmail    = config["Seed:AdminEmail"]    ?? "admin@globaltrade.ma";
         var adminPassword = config["Seed:AdminPassword"] ?? "Admin@1234";
+        await CreateUserIfNotExists(userManager, logger, adminEmail, adminPassword, "Admin", "Admin GlobalTrade", "GlobalTrade");
 
-        var existing = await userManager.FindByEmailAsync(adminEmail);
-        if (existing == null)
+        // Demo users (passwords meet ASP.NET Identity requirements)
+        await CreateUserIfNotExists(userManager, logger, "karim@globalexport.ma", "Export@123", "Exporter",   "Karim Bennani", "GlobalExport Maroc");
+        await CreateUserIfNotExists(userManager, logger, "hans@meridian.de",       "Client@123", "Client",     "Hans Müller",   "Meridian Trade GmbH");
+        await CreateUserIfNotExists(userManager, logger, "sophie@transitlog.fr",   "Transit@123","Transitaire","Sophie Dupont", "TransitLog Europe");
+    }
+
+    private static async Task CreateUserIfNotExists(
+        UserManager<ApplicationUser> userManager, ILogger logger,
+        string email, string password, string role, string name, string company)
+    {
+        var existing = await userManager.FindByEmailAsync(email);
+        if (existing != null)
         {
-            var admin = new ApplicationUser { UserName = adminEmail, Email = adminEmail };
-            var result = await userManager.CreateAsync(admin, adminPassword);
-            if (result.Succeeded)
-            {
-                await userManager.AddToRoleAsync(admin, "Admin");
-                logger.LogInformation("Initial admin created: {Email}", adminEmail);
-            }
-            else
-            {
-                var errors = string.Join(", ", result.Errors.Select(e => e.Description));
-                logger.LogError("Failed to create initial admin: {Errors}", errors);
-            }
+            logger.LogInformation("User already exists: {Email}", email);
+            return;
+        }
+        var user = new ApplicationUser
+        {
+            UserName = email,
+            Email = email,
+            Name = name,
+            Company = company,
+        };
+        var result = await userManager.CreateAsync(user, password);
+        if (result.Succeeded)
+        {
+            await userManager.AddToRoleAsync(user, role);
+            logger.LogInformation("Created user: {Email} ({Role})", email, role);
         }
         else
         {
-            logger.LogInformation("Admin already exists: {Email}", adminEmail);
+            var errors = string.Join(", ", result.Errors.Select(e => e.Description));
+            logger.LogError("Failed to create user {Email}: {Errors}", email, errors);
         }
     }
 }

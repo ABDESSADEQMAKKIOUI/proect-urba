@@ -29,7 +29,19 @@ public class AuthService : IAuthService
         var roles = await _userManager.GetRolesAsync(user);
         var token = GenerateToken(user, roles);
         var expiry = DateTime.UtcNow.AddHours(double.Parse(_config["Jwt:ExpiryHours"] ?? "8"));
-        return new AuthResponseDto { Token = token, ExpiresAt = expiry };
+        return new AuthResponseDto
+        {
+            Token = token,
+            ExpiresAt = expiry,
+            User = new UserDto
+            {
+                Id = user.Id,
+                Email = user.Email!,
+                Name = user.Name,
+                Company = user.Company,
+                Roles = roles.ToList()
+            }
+        };
     }
 
     public async Task<UserDto> RegisterAsync(RegisterDto dto)
@@ -49,7 +61,7 @@ public class AuthService : IAuthService
         var user = await _userManager.FindByIdAsync(userId);
         if (user == null) return null;
         var roles = await _userManager.GetRolesAsync(user);
-        return new UserDto { Id = user.Id, Email = user.Email!, Roles = roles.ToList() };
+        return new UserDto { Id = user.Id, Email = user.Email!, Name = user.Name, Company = user.Company, Roles = roles.ToList() };
     }
 
     private string GenerateToken(ApplicationUser user, IList<string> roles)
